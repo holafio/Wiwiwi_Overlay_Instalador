@@ -1,6 +1,6 @@
 # Wiwiwi Overlay
 
-Overlay y panel de control para streamers de Dead by Daylight (partidas 1v1 y torneos) en Windows.
+Overlay y panel de control para jugadores y streamers de Dead by Daylight (1v1, torneos, streak, mapa en pantalla...) en Windows.
 
 ## Descargar
 
