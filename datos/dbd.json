@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "version": 1,
+ "version": 2,
  "fecha": "2026-12-02",
  "mapas": [
   [
@@ -90,10 +90,6 @@
   [
    "Crotus Prenn Asylum",
    "Father Campbell's Chapel"
-  ],
-  [
-   "Haddonfield",
-   "Lampkin Lane"
   ],
   [
    "Backwater Swamp",
@@ -245,7 +241,6 @@
   "Autohaven Wreckers": "Desguace Autohaven",
   "Coldwind Farm": "Granja Coldwind",
   "Crotus Prenn Asylum": "Psiquiátrico Crotus Prenn",
-  "Haddonfield": "Haddonfield",
   "Backwater Swamp": "Pantano de Aguas Estancadas",
   "Léry's Memorial Institute": "Instituto Conmemorativo Léry",
   "Red Forest": "Bosque Rojo",
@@ -282,7 +277,6 @@
   "Torment Creek": "Arroyo del tormento",
   "Disturbed Ward": "Sala de trastornados",
   "Father Campbell's Chapel": "Capilla del Padre Campbell",
-  "Lampkin Lane": "Avenida Lampkin",
   "The Pale Rose": "La Rosa Pálida",
   "Grim Pantry": "Despensa sombría",
   "Treatment Theater": "Centro de tratamiento",
@@ -378,10 +372,6 @@
   "Father Campbell's Chapel III": "Capilla del Padre Campbell III",
   "Father Campbell's Chapel IV": "Capilla del Padre Campbell IV",
   "Father Campbell's Chapel V": "Capilla del Padre Campbell V",
-  "Lampkin Lane II": "Avenida Lampkin II",
-  "Lampkin Lane III": "Avenida Lampkin III",
-  "Lampkin Lane IV": "Avenida Lampkin IV",
-  "Lampkin Lane V": "Avenida Lampkin V",
   "The Pale Rose II": "La Rosa Pálida II",
   "The Pale Rose III": "La Rosa Pálida III",
   "The Pale Rose IV": "La Rosa Pálida IV",
@@ -868,7 +858,6 @@
   "Unknown": "Desconocido",
   "Wraith": "Espectro",
   "Xenomorph": "Xenomorfo",
-  "Sienna": "Sienna",
   "Troupe": "Compañía",
   "Chaos Shuffle": "Mezcla caótica"
  }
